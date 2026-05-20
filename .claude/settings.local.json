@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(Get-ChildItem -Path \"C:\\\\Users\\\\111111\\\\Downloads\\\\BPoSt_0.0.1.09021336-rb\\\\BPoSt_0.0.1.09021336-rb\" -Force)",
+      "Bash(Format-Table -AutoSize Name, Length, Mode, LastWriteTime)",
+      "PowerShell(Get-ChildItem -Path \"C:\\\\Users\\\\111111\\\\Downloads\\\\BPoSt_0.0.1.09021336-rb\\\\BPoSt_0.0.1.09021336-rb\" -Recurse -Directory -Force | ForEach-Object { $_.FullName.Replace\\(\"C:\\\\Users\\\\111111\\\\Downloads\\\\BPoSt_0.0.1.09021336-rb\\\\BPoSt_0.0.1.09021336-rb\\\\\", \"\"\\) } | Sort-Object)",
+      "PowerShell(Get-ChildItem -Path \"C:\\\\Users\\\\111111\\\\Downloads\\\\BPoSt_0.0.1.09021336-rb\\\\BPoSt_0.0.1.09021336-rb\" -Recurse -File -Force | ForEach-Object { $_.FullName.Replace\\(\"C:\\\\Users\\\\111111\\\\Downloads\\\\BPoSt_0.0.1.09021336-rb\\\\BPoSt_0.0.1.09021336-rb\\\\\", \"\"\\) } | Sort-Object)",
+      "Bash(Remove-Item *)",
+      "PowerShell(Remove-Item *)",
+      "Bash(python3 *)",
+      "Bash(rustfmt *)",
+      "Bash(cargo fmt *)"
+    ]
+  }
+}

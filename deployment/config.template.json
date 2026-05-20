@@ -1,0 +1,22 @@
+{
+  "chunk_size": 0,
+  "min_file_kb": 0,
+  "max_file_kb": 0,
+  "bobtail_k": 0,
+  "default_storage_kb": 0,
+  "mining_difficulty_hex": "",
+  "schedule": {
+    "start_at_utc": "${BPST_CLUSTER_START_UTC:-}",
+    "start_after_sec": "${BPST_CLUSTER_START_DELAY_SEC:-}",
+    "max_clock_skew_sec": "${BPST_CLUSTER_START_MAX_DRIFT_SEC:-}",
+    "jitter_sec": "${BPST_CLUSTER_START_JITTER_SEC:-}"
+  },
+  "nodes": [],
+  "users": [],
+  "observer": {
+    "observer_id": "",
+    "host": "${BPST_ADVERTISE_IP}",
+    "port": 0,
+    "bootstrap": "${BPST_BOOTSTRAP_IP}"
+  }
+}

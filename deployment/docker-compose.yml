@@ -1,0 +1,11 @@
+services:
+  bpst-cluster:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: bpst:latest
+    container_name: bpst-cluster
+    environment: {}
+    volumes: []
+    ports: []
+    restart: unless-stopped
